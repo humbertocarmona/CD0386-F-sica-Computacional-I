@@ -1,4 +1,4 @@
-## ementa
+	## ementa
 
 Noções de algoritmos e lógica de programação. Ajuste de curvas. Gráficos e
 visualização. Precisão, raízes e otimização. Movimento balístico. Movimento oscilatório.
@@ -8,8 +8,8 @@ Integrais e derivadas.
 - [[2-Precisão]]
 - [[3-Gráficos e visualização]]
 - [[4-Raízes e otimização]]
-- [[5-Raízes e otimização]]
-- [[6-Integrais e derivadas]]
-- [[7-Movimento balístico]]
-- [[8-Movimento oscilatório]]
+- [[5-Integrais e derivadas]]
+- [[6-Movimento balístico]]
+- [[7-Movimento oscilatório]]
 
+[[novo]]
